@@ -55,7 +55,7 @@
   "dependencies": {
     "hono": "4.13.24",
     "jose": "6.3.1",
-    "wrangler": "4.172.0"
+    "wrangler": "4.172.1"
   },
   "devDependencies": {
     "cf": "1.0.0",
