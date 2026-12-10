@@ -22,7 +22,7 @@
     "email": "aiko@aitsys.dev",
     "url": "https://github.com/Lulalaby"
   },
-  "packageManager": "npm@11.21.3",
+  "packageManager": "npm@12.2.3",
   "contributors": [
     {
       "name": "Erisa A",
@@ -53,7 +53,7 @@
     }
   ],
   "dependencies": {
-    "hono": "4.13.24",
+    "hono": "5.0.1",
     "jose": "6.3.1",
     "wrangler": "4.172.1"
   },
