@@ -55,10 +55,10 @@
   "dependencies": {
     "hono": "4.13.24",
     "jose": "6.3.1",
-    "wrangler": "4.172.1"
+    "wrangler": "4.173.1"
   },
   "devDependencies": {
-    "cf": "1.0.0",
+    "cf": "1.1.0",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
   },
